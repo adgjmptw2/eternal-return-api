@@ -261,7 +261,6 @@ Things we ran into in production. The [field guide](GUIDE.md) has more: teams, R
 
 - Retrying network errors other than 429. Decide that per use case.
 - Storing games. Games expire, so keep them in your own database; `syncUserGames` tells you what is new.
-- Replay files.
 
 ## License
 
