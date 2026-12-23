@@ -150,7 +150,7 @@ Material codes: Meteorite `401209`, Tree of Life `401208`, Mythril `401304`, For
 
 - There is no `userId`. Join on game id and nickname. All 4,773 players in 210 games matched, with the same team number and character.
 - The nickname is the one from the time of the game, so a current nickname may not match.
-- AI players are listed like anyone else, with no flag. Check `mlbot` in `/v1/games`. `isMLBot` used to be true as well, but it was empty in all 210 games.
+- AI players are listed like anyone else, with no flag. Check `mlbot` in `/v1/games`. The older `isMLBot` field is no longer in the response.
 
 ## Statistics
 
