@@ -69,7 +69,7 @@ The `Season` table and the game use different numbers.
 
 ## AI players
 
-- Games can include AI players. Some have rows like anyone else, with a nickname, a rank and RP: `isMLBot` and `mlbot` are true, and `preMade` is 0. They were in 103 of 403 normal games and 12 of 277 ranked games (games with an `mmrAvg` of 2,657 or less), and in no Cobalt Protocol or Rumble Out game. Skip them when you count characters or win rates. `isMLBot` is only in `/v1/games` rows.
+- Games can include AI players. Some have rows like anyone else, with a nickname, a rank and RP: `mlbot` is true and `preMade` is 0. They were in 103 of 403 normal games and 12 of 277 ranked games (games with an `mmrAvg` of 2,657 or less), and in no Cobalt Protocol or Rumble Out game. Skip them when you count characters or win rates. Rows also had `isMLBot` with the same value until at least November 26, 2026. By December 23 it was gone, from older games too, so check `mlbot`.
 - Other AI players have no rows. A beginner game can come back with a single row.
 - `botAdded` counts both kinds. `matchSize` is the number of other players.
 - When an AI team wins, `victory` is 0 in every row. If that team has no rows, no row ever has rank 1: 8 of the 1,029 games.
